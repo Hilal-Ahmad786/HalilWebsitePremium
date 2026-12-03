@@ -1237,7 +1237,7 @@ Alıcı İmza: __________________
       </ul>
 
       <h2>Trafikten Çekme Belgeli Araç Satışı Nasıl Yapılır?</h2>
-      <p>Çekme belgeli araçlar noter satışı yapılmadan, yazılı sözleşme ile alıcı ve satıcı arasında devredilebilir. Bu nedenle hurda araç alımı yapan firmalarda bu belge önemli bir rol oynar.</p>
+      <p>Çekme belgeli bir aracın nasıl devredileceği, aracın mevcut kayıt durumuna bağlıdır; devir şekli ve gerekli belgeler işlemden önce ilgili noter veya trafik tescil biriminden teyit edilmelidir.</p>
 
       <h2>Sonuç: Trafikten Çekme Belgesi Alma Süreci Basittir</h2>
       <p>Özetle; noter üzerinden yapılan başvuru ile plakalar teslim edilir, sistem güncellenir ve araç trafikten çekilmiş statüsüne alınır. İşlem ortalama 5–10 dakika içinde tamamlanabilir. Trafikten çekme belgesi, hem vergi yükünden kurtarır hem de aracı hurdaya ayırma veya satma sürecinde yasal güvence sağlar.</p>

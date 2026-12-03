@@ -491,4 +491,459 @@ export const services: Service[] = [
     ],
     relatedServiceSlugs: ['pert-arac-alim', 'hasarli-arac-alim', 'kazali-arac-alim'],
   },
+  {
+    "id": "cekme-belgeli-arac-alim",
+    "slug": "cekme-belgeli-arac-alim",
+    "title": "Çekme Belgeli Araç Alımı",
+    "shortDescription": "Çekme belgeli aracınızı fotoğrafla değerlendirelim; ücretsiz ekspertiz, belge kontrolü, çekici ve noter sonrası ödeme adımlarını birlikte planlayalım.",
+    "fullDescription": "<h3>Çekme belgeli araç nedir?\nÇekme belgeli araç, trafikten çekilmesine ilişkin kaydı bulunan araçtır; çekme belgesi ile hurda belgesi aynı şey değildir. Aracın mevcut kayıt durumunu ve devre uygunluğunu belge üzerinden teyit ediyoruz. Çekme belgeli araç alan yerler arasında karar verirken alıcının bu ayrımı açıklamasını, teklifin kapsamını ve teslim koşullarını sormanız yararlıdır.</h3>\n<p>Araban Nakit olarak çekme belgeli araç alım satım görüşmesine fotoğraflarla başlıyoruz. Aracınızın marka, model ve yıl bilgisini, bilinen hasarını, çalışıp çalışmadığını ve bulunduğu konumu paylaşabilirsiniz. Günlük dilde kullanılan “çekme belgeli hurda araç alanlar” ifadesi farklı kayıt durumlarını bir arada anlatabilir; biz aracın görünümünü ve resmî kaydını ayrı ele alıyoruz. Uzun süredir beklemesi, tek başına hurda kaydı bulunduğunu göstermez.</p>\n<h3>Satış süreci nasıl işler?\nFotoğrafla ön değerlendirmede, paylaştığınız bilgiler üzerinden 30 dakikada teklif sunuyoruz; yerinde inceleme sonrası son bedeli netleştiriyoruz. Ücretsiz ekspertizde araç bütünlüğünü ve mevcut durumu değerlendiriyor, anlaşma aşamasında teslim noktasını belirliyoruz. Devre uygunluk teyit edildikten sonra noter hazırlığı yapılır. Kapsamdaki satışta bedel devir öncesi Güvenli Ödeme Sistemi’ne aktarılır; devir tamamlanınca ödeme satıcıya geçer.</h3>\n<p>Noter sonrası aynı gün ödeme sunuyoruz. Alımını gerçekleştirdiğimiz araçta gerekli çekici ve noter masrafı bize aittir. Eksik belge veya işlem kısıtı varsa, satışın tamamlanma zamanı bu konunun çözülmesine bağlıdır. İnceleme randevusuyla noter randevusunu aracın ve kayıt sahibinin hazırlığına göre birlikte belirleyelim.</p>\n<h3>Çekme belgeli araçta neye dikkat edilir?\nAraç başka birinin otoparkında duruyorsa anahtara erişimi, giriş saatini ve çekici yaklaşımını öğrenin. Belgede görünen kayıt sahibiyle işlemi yapacak kişi farklıysa temsil yetkisi önceden teyit edilir. Motorun çalıştığı bilgisi, aracın yola çıkarılabileceğini tek başına göstermez; taşımayı mevcut kayda uygun biçimde planlarız.</h3>\n<p>Varsa raporları, sonradan sökülen aksamı ve bildiğiniz kayıt kısıtlarını ilk görüşmede belirtin. <a href=\"/blog/trafikten-cekme-belgesi-nasil-alinir-2025\">Çekme belgesi nasıl alınır?</a> konusunun ayrıntılarını ilgili rehberde bulabilirsiniz. Güncel fotoğrafları ve mevcut belge bilgisini WhatsApp’tan gönderin; aracınız için uygun satış yolunu birlikte netleştirelim.</p>",
+    "icon": "FaFileAlt",
+    "features": [
+      "Fotoğrafla ön değerlendirme",
+      "Yerinde ücretsiz ekspertiz",
+      "Mevcut kayıt kontrolü",
+      "Planlı araç teslimi"
+    ],
+    "benefits": [
+      "Çekici masrafı bize ait",
+      "Noter masrafı bize ait",
+      "Otuz dakikada teklif",
+      "Noter sonrası aynı gün ödeme"
+    ],
+    "image": "/images/araban-nakit-2026/services/hurda-arac-alim.webp",
+    "order": 9,
+    "metaTitle": "Çekme Belgeli Araç Alan Yerler | Araban Nakit",
+    "metaDescription": "Çekme belgeli araç alan yerler arıyorsanız Araban Nakit’e ulaşın. Ücretsiz ekspertiz, çekici desteği ve noter sonrası aynı gün ödeme ile satışınızı planlayın.",
+    "published": true,
+    "vehicleTypes": [
+      {
+        "title": "Çekme belgeli otomobil",
+        "description": "Mevcut durumu ve kayıt bilgisiyle birlikte değerlendirilir."
+      },
+      {
+        "title": "Çekme belgeli hafif ticari",
+        "description": "Araç sınıfı ve işlem uygunluğu belge üzerinden teyit edilir."
+      },
+      {
+        "title": "Hasarlı araç",
+        "description": "Görünür hasar ve varsa önceki rapor birlikte ele alınır."
+      },
+      {
+        "title": "Kazalı araç",
+        "description": "Kaza sonrası mevcut bütünlük yerinde incelenir."
+      },
+      {
+        "title": "Pert olarak anılan araç",
+        "description": "Resmî dosyadaki tespit ve kayıt durumu ayrıca kontrol edilir."
+      },
+      {
+        "title": "Motor arızalı araç",
+        "description": "Bildiğiniz arıza ve varsa teknik rapor üzerinden ön görüşme yapılır."
+      },
+      {
+        "title": "Şanzıman arızalı araç",
+        "description": "Hareket durumu ve taşıma ihtiyacı baştan konuşulur."
+      },
+      {
+        "title": "Uzun süredir bekleyen araç",
+        "description": "Güncel fotoğraf, erişim ve belge durumu değerlendirmeye alınır."
+      }
+    ],
+    "valuationFactors": [
+      {
+        "title": "Marka ve model",
+        "description": "Temel araç bilgisi mevcut belgeyle karşılaştırılır."
+      },
+      {
+        "title": "Model yılı",
+        "description": "Aracın yılı ön değerlendirme bilgisine eklenir."
+      },
+      {
+        "title": "Bilinen kilometre",
+        "description": "Okunamayan veya yaklaşık bilgi ayrıca belirtilir."
+      },
+      {
+        "title": "Gövde durumu",
+        "description": "Görünür hasar ve araç bütünlüğü incelenir."
+      },
+      {
+        "title": "Kabin durumu",
+        "description": "Erişilebilen iç bölümün mevcut hâli değerlendirilir."
+      },
+      {
+        "title": "Mekanik durum",
+        "description": "Çalışma ve hareket bilgisi bildiğiniz kadarıyla alınır."
+      },
+      {
+        "title": "Teslim kapsamı",
+        "description": "Araçla verilecek aksam anlaşmada netleştirilir."
+      },
+      {
+        "title": "Kayıt bilgisi",
+        "description": "Çekme durumu ve devre uygunluk teyit edilir."
+      },
+      {
+        "title": "Erişim koşulları",
+        "description": "Konum ve yükleme alanı taşıma hazırlığında ele alınır."
+      }
+    ],
+    "documents": [
+      "Kayıt sahibinin kimlik bilgileri",
+      "Ruhsat veya mevcut tescil belgesi",
+      "Çekme kaydına ilişkin mevcut evrak",
+      "Temsil gerekiyorsa noterle teyit edilen yetki belgesi",
+      "Varsa önceki hasar veya ekspertiz raporu"
+    ],
+    "scenarios": [
+      {
+        "title": "Araç başka ilçede",
+        "description": "Konumu ve aracı gösterecek kişiyi paylaşın. İncelemeyi erişim durumuna göre planlayalım."
+      },
+      {
+        "title": "Ruhsata ulaşamıyorum",
+        "description": "Eksik belgeyi ilk görüşmede söyleyin. Gerekli tamamlama işlemi noterle teyit edilir."
+      },
+      {
+        "title": "Araç yürümüyor",
+        "description": "Yeni bir çalıştırma denemesi yapmanız gerekmez. Mevcut durumuyla inceleme ve çekici hazırlığı yapabiliriz."
+      }
+    ],
+    "serviceFaqs": [
+      {
+        "question": "Çekme belgesi hurda belgesi midir?",
+        "answer": "Hayır, farklı kayıt durumlarını ifade ederler. Aracın işlem yolu mevcut belge üzerinden teyit edilir."
+      },
+      {
+        "question": "Çekme belgeli araç alımı için nasıl başvururum?",
+        "answer": "Fotoğrafları, marka ve modeli, mevcut belge bilgisini WhatsApp’tan gönderin. Telefonla konumu da paylaşabilirsiniz."
+      },
+      {
+        "question": "İlk teklif kesin bedel midir?",
+        "answer": "Fotoğrafla verilen teklif ön değerlendirmeye dayanır. Son bedeli ücretsiz yerinde incelemeden sonra netleştiriyoruz."
+      },
+      {
+        "question": "Çalışmayan aracı getirmem gerekir mi?",
+        "answer": "Aracı bulunduğu yerde değerlendirebiliriz. Alım gerçekleşirse gerekli çekici masrafını biz karşılıyoruz."
+      },
+      {
+        "question": "Noter masrafını kim öder?",
+        "answer": "Gerçekleştirdiğimiz noter satışında bu masraf bize aittir. Mevcut araç borçları ve kayıt kısıtları ayrıca ele alınır."
+      },
+      {
+        "question": "Ödeme ne zaman yapılır?",
+        "answer": "Devre uygun araçta noter sonrası aynı gün ödeme sunuyoruz. Kapsamdaki satışta bedel devir öncesi güvenli sisteme aktarılır ve devirle satıcıya geçer."
+      },
+      {
+        "question": "Kayıt sahibi gelemiyorsa işlem olur mu?",
+        "answer": "Temsil yetkisi ve gerekli belgeler noterle önceden teyit edilir. Anahtara sahip olmak tek başına satış yetkisini göstermez."
+      }
+    ],
+    "relatedServiceSlugs": [
+      "hasarli-arac-alim",
+      "hurda-arac-alim",
+      "ekspertiz"
+    ]
+  },
+  {
+    "id": "arizali-motor-hasarli-arac-alim",
+    "slug": "arizali-motor-hasarli-arac-alim",
+    "title": "Arızalı ve Motor Hasarlı Araç Alımı",
+    "shortDescription": "Motor veya şanzıman arızalı aracınızı mevcut hâliyle değerlendirelim; ücretsiz ekspertiz, çekici ve noter sonrası ödeme hazırlığını birlikte yapalım.",
+    "fullDescription": "<h3>Arızalı araç nedir?\nArızalı araç, mekanik veya elektriksel bir sorun nedeniyle kullanılamayan ya da kullanımında problem bulunan araçtır. Motor ve şanzıman sorunları bu kapsamda ayrı değerlendirilir; kesin teşhis yoksa bildiğiniz belirtileri aktarmanız yeterlidir. Arızalı araç alan yerler arasında seçim yaparken teklifin hangi bilgiye dayandığını ve incelemenin nasıl yapılacağını sorun.</h3>\n<p>Araban Nakit olarak arızalı araç alım satım görüşmesinde aracınızın mevcut durumundan başlıyoruz. Marka, model, yıl, bilinen kilometre ve konumu fotoğraflarla paylaşın. Araç servisteyse elinizdeki teknik tespiti ekleyebilirsiniz. Arızanın adı kesinleşmediyse tahmininizi rapor gibi sunmanız gerekmez; belirsiz konuları yerinde değerlendirmede ayrıca ele alıyoruz. Satış görüşmesi için yeni bir teknik işlem yaptırmanız şart değildir.</p>\n<h3>Satış süreci nasıl işler?\nGönderdiğiniz fotoğraf ve bilgiler üzerinden 30 dakikada teklif sunuyoruz. Bu ön değerlendirmeyi ücretsiz ekspertiz izler; aracın bütünlüğü ve görülebilen durumu incelendikten sonra son bedelde anlaşırız. Motor arızalı araç alım satım sürecinde araçla birlikte teslim edilecek aksamı ve anahtarın kimde olduğunu da netleştiririz. Ardından devre uygunluk ve belge hazırlığı kontrol edilir.</h3>\n<p>Uygun noter satışında bedel önce Güvenli Ödeme Sistemi’ne aktarılır, devir tamamlandığında satıcıya geçer. Noter sonrası aynı gün ödeme sunuyoruz. Alımı yapılan aracın gerekli çekici ve noter masrafını biz karşılıyoruz. Belge eksikliği veya kayıt kısıtı bulunuyorsa tamamlanacak adımlar ve randevu zamanı ayrıca teyit edilir. Aracı gösterecek kişiyle resmî işlemi yapacak kişinin aynı olması gerekmediğinden, görevleri önceden konuşmak yararlıdır.</p>\n<h3>Arızalı araçta neye dikkat edilir?\nMotorun çalışması ile aracın hareket edebilmesi farklı bilgilerdir. Direksiyonun kilitli olduğunu, anahtarın bulunmadığını veya tekerleğin dönmediğini biliyorsanız söyleyin; yeniden denemeniz gerekmez. Kapalı otopark, dar kapı ve yükleme alanı bilgisi çekici hazırlığına yardımcı olur.</h3>\n<p>Serviste sökülmüş aksam varsa nerede tutulduğunu ve teslimde verilip verilmeyeceğini öğrenin. Motor arızalı araç alanlar ile görüşürken aynı güncel fotoğrafları kullanın. Arızalı araba alan yerler araştırmanızı sonlandırmadan teklifin kapsamını, masrafları ve resmî işlem sırasını teyit edin. WhatsApp’tan güncel görüntüleri gönderin; ilk değerlendirmeyi birlikte başlatalım.</p>",
+    "icon": "FaTools",
+    "features": [
+      "Mevcut hâliyle değerlendirme",
+      "Fotoğrafla ön teklif",
+      "Ücretsiz yerinde ekspertiz",
+      "Mekanik durum incelemesi"
+    ],
+    "benefits": [
+      "Çekici masrafı bize ait",
+      "Noter masrafı bize ait",
+      "Otuz dakikada teklif",
+      "Noter sonrası aynı gün ödeme"
+    ],
+    "image": "/images/araban-nakit-2026/services/hasarli-arac-alim.webp",
+    "order": 10,
+    "metaTitle": "Arızalı Araç Alan Yerler | Araban Nakit",
+    "metaDescription": "Arızalı araç alan yerler arıyorsanız Araban Nakit’e yazın. Motor ve şanzıman arızalı aracınızı ücretsiz ekspertizle değerlendirip satış adımlarını planlayın.",
+    "published": true,
+    "vehicleTypes": [
+      {
+        "title": "Motor arızalı otomobil",
+        "description": "Bilinen arıza ve mevcut bütünlüğüyle değerlendirilir."
+      },
+      {
+        "title": "Şanzıman arızalı otomobil",
+        "description": "Hareket durumuna göre inceleme ve taşıma planlanır."
+      },
+      {
+        "title": "Çalışmayan hafif ticari",
+        "description": "Araç sınıfı ve belge durumuyla birlikte ele alınır."
+      },
+      {
+        "title": "Elektrik arızalı araç",
+        "description": "Kesin teşhis yoksa bilinen belirtiler paylaşılır."
+      },
+      {
+        "title": "Hararet geçmişi bulunan araç",
+        "description": "Elinizdeki rapor ve bilinen olay bilgisi değerlendirmeye eklenir."
+      },
+      {
+        "title": "Serviste bekleyen araç",
+        "description": "Araca erişim ve teslim kapsamı önceden konuşulur."
+      },
+      {
+        "title": "Çekme belgeli arızalı araç",
+        "description": "Fiziki durumun yanında mevcut kayıt ayrıca teyit edilir."
+      },
+      {
+        "title": "Kazayla birlikte mekanik hasarlı araç",
+        "description": "Kaza ve arıza bilgileri birlikte incelenir."
+      }
+    ],
+    "valuationFactors": [
+      {
+        "title": "Araç kimliği",
+        "description": "Marka ve model belge bilgisiyle eşleştirilir."
+      },
+      {
+        "title": "Yaş bilgisi",
+        "description": "Model yılı değerlendirmeye alınır."
+      },
+      {
+        "title": "Kullanım geçmişi",
+        "description": "Bilinen kilometre ve bekleme durumu paylaşılır."
+      },
+      {
+        "title": "Teknik tespit",
+        "description": "Varsa mevcut servis raporu incelenir."
+      },
+      {
+        "title": "Çalışma bilgisi",
+        "description": "Motorun bilinen son durumu öğrenilir."
+      },
+      {
+        "title": "Hareket durumu",
+        "description": "Yürüme ve yüklemeye ilişkin mevcut bilgi alınır."
+      },
+      {
+        "title": "Araç bütünlüğü",
+        "description": "Sökülmüş aksamın teslim kapsamı belirlenir."
+      },
+      {
+        "title": "Dış ve iç durum",
+        "description": "Gövde ve kabin görünümü birlikte değerlendirilir."
+      },
+      {
+        "title": "Tescil durumu",
+        "description": "Satışa ilişkin belge ve kayıt uygunluğu teyit edilir."
+      }
+    ],
+    "documents": [
+      "Kayıt sahibinin kimlik bilgileri",
+      "Ruhsat veya mevcut tescil belgesi",
+      "Varsa servis tespiti veya ekspertiz raporu",
+      "Varsa çekme kaydına ilişkin evrak",
+      "Temsil durumunda noterle teyit edilen yetki belgesi"
+    ],
+    "scenarios": [
+      {
+        "title": "Arıza kesinleşmedi",
+        "description": "Bildiğiniz son durumu anlatın. Kesin olmayan teşhisi teyit gerektiren bilgi olarak ele alıyoruz."
+      },
+      {
+        "title": "Aksam serviste ayrı tutuluyor",
+        "description": "Teslimde hangi aksamın araçla verileceğini öğrenin. Son bedeli bu kapsamla netleştirelim."
+      },
+      {
+        "title": "Araç kapalı otoparkta",
+        "description": "Giriş yüksekliğini ve erişim saatini bildirin. Taşıma uygunluğu mevcut koşullarla değerlendirilir."
+      }
+    ],
+    "serviceFaqs": [
+      {
+        "question": "Arızalı araç alan yerler kesin teşhis ister mi?",
+        "answer": "İlk görüşme için bildiğiniz belirtiler ve fotoğraflar yeterlidir. Varsa raporu ekleyin; bilmediğiniz konuda teşhis üretmeniz gerekmez."
+      },
+      {
+        "question": "Motoru çalıştırmadan teklif alabilir miyim?",
+        "answer": "Mevcut durumuyla ön değerlendirme isteyebilirsiniz. Son teklif için ücretsiz ekspertiz planlıyoruz."
+      },
+      {
+        "question": "Şanzıman arızalı araç da değerlendiriliyor mu?",
+        "answer": "Evet, mevcut durumunu ve bilinen hareket bilgisini paylaşabilirsiniz. İnceleme ve çekici hazırlığını buna göre yaparız."
+      },
+      {
+        "question": "Araç servisteyse görüşmeyi kim yürütür?",
+        "answer": "Siz satış görüşmesini yürütürken servis görevlisi aracı gösterebilir. Resmî işlemi yapacak kişinin yetkisi ayrıca teyit edilir."
+      },
+      {
+        "question": "Çekici ücretini ben mi karşılarım?",
+        "answer": "Alımını gerçekleştirdiğimiz araçta gerekli çekici masrafını biz karşılıyoruz. Konumu ve erişim koşullarını önceden paylaşın."
+      },
+      {
+        "question": "Noter sonrası ödeme aynı gün mü?",
+        "answer": "Gerekli işlemleri tamamlanan satışta aynı gün ödeme sunuyoruz. Kapsamdaki işlemde bedel devir öncesi güvenli sisteme aktarılır."
+      },
+      {
+        "question": "Ön teklifle son bedel farklı olabilir mi?",
+        "answer": "Ön teklif gönderdiğiniz bilgilere dayanır. Yerinde görülen durum ve teslim kapsamı üzerinden son bedelde birlikte anlaşırız."
+      }
+    ],
+    "relatedServiceSlugs": [
+      "hasarli-arac-alim",
+      "kazali-arac-alim",
+      "ekspertiz"
+    ]
+  },
+  {
+    "id": "yanik-sel-hasarli-arac-alim",
+    "slug": "yanik-sel-hasarli-arac-alim",
+    "title": "Yanık ve Sel Hasarlı Araç Alımı",
+    "shortDescription": "Yanmış, sel veya dolu hasarlı aracınızın güncel fotoğraflarını gönderin; mevcut durumunu ücretsiz ekspertizle değerlendirelim, satış hazırlığını planlayalım.",
+    "fullDescription": "<h3>Yanık, sel ve dolu hasarlı araç nedir?\nBu grupta yangından kısmen veya tamamen etkilenmiş, suya maruz kalmış ya da dolu nedeniyle hasarlanmış araçlar değerlendirilir. Hasarın görünümü, aracın bütün teknik durumunu veya resmî kayıt statüsünü tek başına açıklamaz. Yanık araç alan yerler ve sel hasarlı araç satışı araştırmanızda elinizdeki raporla güncel fotoğrafları birlikte paylaşabilirsiniz.</h3>\n<p>Araban Nakit olarak öncelikle ne olduğunu bildiğiniz kadarıyla dinliyoruz. Yangının etkilediği bölümleri, suya maruz kalma bilgisini veya görünür dolu izlerini aktarın. Olayın ayrıntısı kesin değilse bunu açıkça belirtin. Görünmeyen alanlar hakkında hasarsız varsayımı yapmıyoruz; satın alma değerlendirmemizi erişilebilen mevcut durum ve belge bilgisiyle yürütüyoruz. Bir fotoğraftan kesin teknik sonuç çıkarmak yerine incelemede görülen noktaları birlikte konuşuyoruz.</p>\n<h3>Satış süreci nasıl işler?\nGüncel görüntüleri, marka ve modeli, konumu gönderdiğinizde 30 dakikada ön teklif sunuyoruz. Ücretsiz ekspertizle aracı yerinde inceleyip son bedeli ve teslim kapsamını netleştiriyoruz. Anlaşma sonrasında kayıt durumuna uygun resmî hazırlık yapılır. Devre uygun araçta noter satışı planlanır; kapsamdaki işlemde bedel önce Güvenli Ödeme Sistemi’ne aktarılır ve devirle satıcıya geçer.</h3>\n<p>Noter sonrası aynı gün ödeme sunuyoruz. Alımı yapılan aracın gerekli çekici ve noter masrafı bize aittir. Resmî hurda kaydı veya hurdaya ayırma söz konusuysa teslim, kayıt ve ödeme yolu ayrıca teyit edilir. Ön teklif, her aracın aynı resmî işlemle devredilebileceği anlamına gelmez; mevcut belgeyi randevu öncesinde birlikte ele alalım.</p>\n<h3>Bu hasarlarda neye dikkat edilir?\nAracı çalıştırarak veya erişilemeyen bölümleri zorlayarak yeni bir deneme yapmanız gerekmez. Fotoğrafı güvenle erişebildiğiniz alanlardan çekin. Araç başkasının alanındaysa anahtarı, giriş saatini ve teslim yetkisini öğrenin. Sökülmüş aksam varsa teslim kapsamını baştan söyleyin.</h3>\n<p>Yanmış araba alan işletmelerle görüşürken kısmi ve tam yanma bilgisini karıştırmayın; emin değilseniz teyit gerektiğini belirtin. Dolu hasarlı araç satmak isteyenler de hasarın yalnızca görünür yüzeylerle sınırlı olduğunu varsaymadan mevcut raporu paylaşabilir. WhatsApp’tan elinizdeki bilgileri gönderin; inceleme, belge ve teslim hazırlığını birlikte planlayalım.</p>",
+    "icon": "FaExclamationTriangle",
+    "features": [
+      "Hasar türüne göre değerlendirme",
+      "Fotoğrafla ön inceleme",
+      "Ücretsiz yerinde ekspertiz",
+      "Belgeye uygun işlem hazırlığı"
+    ],
+    "benefits": [
+      "Çekici masrafı bize ait",
+      "Noter masrafı bize ait",
+      "Otuz dakikada teklif",
+      "Noter sonrası aynı gün ödeme"
+    ],
+    "image": "/images/araban-nakit-2026/services/kazali-arac-alim.webp",
+    "order": 11,
+    "metaTitle": "Yanık Araç Alan Yerler, Sel Hasarlı Araç Satışı | Araban Nakit",
+    "metaDescription": "Yanık araç alan yerler ve sel hasarlı araç satışı için Araban Nakit’e yazın. Ücretsiz ekspertizle mevcut hasarı, belge durumunu ve satış sürecini netleştirin.",
+    "published": true,
+    "vehicleTypes": [
+      {
+        "title": "Kısmi yanmış otomobil",
+        "description": "Etkilendiği bilinen alanlar mevcut durumuyla incelenir."
+      },
+      {
+        "title": "Tam yanmış otomobil",
+        "description": "Araç bütünlüğü ve kayıt yolu ayrıca değerlendirilir."
+      },
+      {
+        "title": "Motor bölümü yanmış araç",
+        "description": "Erişilebilen alanlar ve mevcut rapor birlikte ele alınır."
+      },
+      {
+        "title": "Kabini yanmış araç",
+        "description": "Görünür hasar ile belge bilgisi ayrı kontrol edilir."
+      },
+      {
+        "title": "Sel hasarlı otomobil",
+        "description": "Bilinen suya maruz kalma bilgisi değerlendirmeye eklenir."
+      },
+      {
+        "title": "Su hasarlı hafif ticari",
+        "description": "Araç sınıfı ve işlem uygunluğu teyit edilir."
+      },
+      {
+        "title": "Dolu hasarlı araç",
+        "description": "Güncel dış görünüm ve varsa rapor üzerinden görüşülür."
+      },
+      {
+        "title": "Birden fazla hasarı bulunan araç",
+        "description": "Her hasar türü bilinen kapsamıyla ayrıca belirtilir."
+      }
+    ],
+    "valuationFactors": [
+      {
+        "title": "Marka ve model",
+        "description": "Aracın temel kimliği belgeyle teyit edilir."
+      },
+      {
+        "title": "Model yılı",
+        "description": "Yıl bilgisi değerlendirmeye alınır."
+      },
+      {
+        "title": "Hasar türü",
+        "description": "Yangın, su ve dolu bilgileri ayrı kaydedilir."
+      },
+      {
+        "title": "Hasarın yayılımı",
+        "description": "Görünür ve raporlanmış alanlar birlikte incelenir."
+      },
+      {
+        "title": "Mevcut bütünlük",
+        "description": "Eksik veya sökülmüş aksam belirtilir."
+      },
+      {
+        "title": "Kabin ve gövde",
+        "description": "Erişilebilen bölümlerin güncel hâli değerlendirilir."
+      },
+      {
+        "title": "Önceki belgeler",
+        "description": "Varsa hasar veya ekspertiz raporu incelenir."
+      },
+      {
+        "title": "Resmî kayıt",
+        "description": "Devre veya ilgili teslim yoluna uygunluk teyit edilir."
+      },
+      {
+        "title": "Taşıma koşulları",
+        "description": "Açık konum ve yükleme erişimi planlamaya eklenir."
+      }
+    ],
+    "documents": [
+      "Kayıt sahibinin kimlik bilgileri",
+      "Ruhsat veya mevcut tescil belgesi",
+      "Varsa yangın, su veya dolu hasarına ilişkin rapor",
+      "Varsa çekme veya hurda kaydına ilişkin evrak",
+      "Temsil gerekiyorsa noterle teyit edilen yetki belgesi"
+    ],
+    "scenarios": [
+      {
+        "title": "Yangının kapsamını bilmiyorum",
+        "description": "Bildiğiniz olay bilgisini ve güncel görüntüleri paylaşın. Kesin olmayan noktalar incelemede ayrıca ele alınır."
+      },
+      {
+        "title": "Suya maruz kaldı ama çalışması bilinmiyor",
+        "description": "Yeni bir çalıştırma denemesi yapmanız gerekmez. Mevcut hâliyle değerlendirme isteyebilirsiniz."
+      },
+      {
+        "title": "Dolu izi var, rapor yok",
+        "description": "Güvenle çekebildiğiniz genel ve yakın plan fotoğrafları gönderin. Ön görüşme için rapor eksikliğini belirtmeniz yeterlidir."
+      }
+    ],
+    "serviceFaqs": [
+      {
+        "question": "Yanık araç alan yerler kısmi yanmış aracı değerlendirir mi?",
+        "answer": "Kısmi yanma bilgisiyle başvurabilirsiniz. Son teklif mevcut durum ve belge değerlendirmesinden sonra netleşir."
+      },
+      {
+        "question": "Tam yanmış araç için normal devir yapılır mı?",
+        "answer": "İşlem yolu yalnızca görüntüye bakılarak belirlenmez. Mevcut kayıt ve ilgili resmî şartlar teyit edilir."
+      },
+      {
+        "question": "Sel hasarlı araç satışı için çalıştırmam gerekir mi?",
+        "answer": "Hayır, yeni bir deneme yapmanız gerekmez. Bilinen son durum ve fotoğraflarla başlayabiliriz."
+      },
+      {
+        "question": "Dolu hasarlı araç da bu hizmete dâhil mi?",
+        "answer": "Evet, güncel görüntülerle değerlendirme isteyebilirsiniz. Varsa raporu da paylaşın."
+      },
+      {
+        "question": "Teklif nasıl veriliyor?",
+        "answer": "Fotoğraf ve bilgilerle ön teklif, ücretsiz ekspertizle son bedel belirlenir. Teslim kapsamı anlaşmada netleştirilir."
+      },
+      {
+        "question": "Masraflar ve ödeme nasıl ilerler?",
+        "answer": "Alımı yapılan araçta gerekli çekici ve noter masrafı bize aittir. Devre uygun araçta noter sonrası aynı gün ödeme sunuyoruz; farklı kayıt yolundaki şartlar ayrıca teyit edilir."
+      }
+    ],
+    "relatedServiceSlugs": [
+      "hasarli-arac-alim",
+      "pert-arac-alim",
+      "ekspertiz"
+    ]
+  },
 ];

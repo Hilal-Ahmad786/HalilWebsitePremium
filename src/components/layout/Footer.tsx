@@ -11,6 +11,9 @@ const services = [
   ['hasarli-arac-alim', 'Hasarlı Araç Alımı'],
   ['pert-arac-alim', 'Pert Araç Alımı'],
   ['hurda-arac-alim', 'Hurda Araç Alımı'],
+  ['cekme-belgeli-arac-alim', 'Çekme Belgeli Araç Alımı'],
+  ['arizali-motor-hasarli-arac-alim', 'Arızalı Araç Alımı'],
+  ['yanik-sel-hasarli-arac-alim', 'Yanık ve Sel Hasarlı Araç'],
 ];
 const publishedCities = cities.filter((city) => city.published);
 
@@ -23,8 +26,6 @@ export function Footer() {
           <p className="mt-5 max-w-xs text-sm leading-6 text-muted">{siteConfig.description}. 7/24 hizmet, anında ödeme ve ücretsiz ekspertiz garantisi.</p>
           <div className="mt-5 flex flex-wrap gap-2 text-xs font-bold text-ink">
             <span className="border border-line px-3 py-1.5">6+ Yıl Tecrübe</span>
-            <span className="border border-line px-3 py-1.5">5000+ Araç Alımı</span>
-            <span className="border border-line px-3 py-1.5">%98 Memnuniyet</span>
           </div>
           <div className="mt-5 flex gap-3">
             <a aria-label="Facebook" href={siteConfig.social.facebook} target="_blank" rel="noopener noreferrer" className="grid h-9 w-9 place-items-center border border-line"><FaFacebookF /></a>

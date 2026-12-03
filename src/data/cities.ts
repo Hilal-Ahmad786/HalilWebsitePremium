@@ -1,4 +1,6 @@
 // src/data/cities.ts
+import { cityContent } from './city-content';
+
 export interface CityData {
   id: string;
   slug: string;
@@ -33,11 +35,11 @@ export interface CityData {
     description: string;
   }>;
   stats: {
-    vehiclesBought: string;
     responseTime: string;
-    satisfaction: string;
     experience: string;
   };
+  /** Editorial FAQ merged from city-content.ts. */
+  faqs?: Array<{ question: string; answer: string }>;
   seoContent: {
     sections: Array<{
       title: string;
@@ -47,7 +49,7 @@ export interface CityData {
   published: boolean;
 }
 
-export const cities: CityData[] = [
+const baseCities: CityData[] = [
   {
     id: 'istanbul',
     slug: 'istanbul-hasarli-arac-alimi',
@@ -144,9 +146,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '8K+',
       responseTime: '2 saat',
-      satisfaction: '%98',
       experience: '15 yıl',
     },
     seoContent: {
@@ -260,9 +260,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '3K+',
       responseTime: '3 saat',
-      satisfaction: '%97',
       experience: '12 yıl',
     },
     seoContent: {
@@ -372,9 +370,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '2.5K+',
       responseTime: '2-3 saat',
-      satisfaction: '%98',
       experience: '10 yıl',
     },
     seoContent: {
@@ -402,7 +398,7 @@ export const cities: CityData[] = [
       tagline: 'Bursa\'nın Güvenilir Araç Alım Merkezi',
       title: 'Bursa Hasarlı Araç Alımı',
       subtitle: 'Nilüfer • Osmangazi • Yıldırım • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Bursa\'nın Tüm İlçelerinde Profesyonel Hizmet',
@@ -438,7 +434,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -464,9 +460,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.8K+',
       responseTime: '3-4 saat',
-      satisfaction: '%97',
       experience: '8 yıl',
     },
     seoContent: {
@@ -556,9 +550,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.5K+',
       responseTime: '2-3 saat',
-      satisfaction: '%96',
       experience: '7 yıl',
     },
     seoContent: {
@@ -582,7 +574,7 @@ export const cities: CityData[] = [
       tagline: 'Adana\'nın Güvenilir Araç Alım Merkezi',
       title: 'Adana Hasarlı Araç Alımı',
       subtitle: 'Seyhan • Çukurova • Yüreğir • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Adana\'nın Tüm İlçelerinde Profesyonel Hizmet',
@@ -618,7 +610,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -644,9 +636,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.2K+',
       responseTime: '3-4 saat',
-      satisfaction: '%97',
       experience: '6 yıl',
     },
     seoContent: {
@@ -670,7 +660,7 @@ export const cities: CityData[] = [
       tagline: 'Gaziantep\'in Güvenilir Araç Alım Merkezi',
       title: 'Gaziantep Hasarlı Araç Alımı',
       subtitle: 'Şahinbey • Şehitkamil • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Gaziantep\'in Tüm İlçelerinde Profesyonel Hizmet',
@@ -706,7 +696,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -732,9 +722,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.1K+',
       responseTime: '3-4 saat',
-      satisfaction: '%98',
       experience: '5 yıl',
     },
     seoContent: {
@@ -758,7 +746,7 @@ export const cities: CityData[] = [
       tagline: 'Kocaeli\'nin Güvenilir Araç Alım Merkezi',
       title: 'Kocaeli Hasarlı Araç Alımı',
       subtitle: 'İzmit • Gebze • Darıca • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Kocaeli\'nin Tüm İlçelerinde Profesyonel Hizmet',
@@ -794,7 +782,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -820,9 +808,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '2K+',
       responseTime: '2-3 saat',
-      satisfaction: '%99',
       experience: '9 yıl',
     },
     seoContent: {
@@ -846,7 +832,7 @@ export const cities: CityData[] = [
       tagline: 'Mersin\'in Güvenilir Araç Alım Merkezi',
       title: 'Mersin Hasarlı Araç Alımı',
       subtitle: 'Yenişehir • Mezitli • Toroslar • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Mersin\'in Tüm İlçelerinde Profesyonel Hizmet',
@@ -882,7 +868,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -908,9 +894,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1K+',
       responseTime: '3-4 saat',
-      satisfaction: '%97',
       experience: '6 yıl',
     },
     seoContent: {
@@ -934,7 +918,7 @@ export const cities: CityData[] = [
       tagline: 'Konya\'nın Güvenilir Araç Alım Merkezi',
       title: 'Konya Hasarlı Araç Alımı',
       subtitle: 'Selçuklu • Meram • Karatay • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Konya\'nın Tüm İlçelerinde Profesyonel Hizmet',
@@ -970,7 +954,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -996,9 +980,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.5K+',
       responseTime: '3-4 saat',
-      satisfaction: '%98',
       experience: '6 yıl',
     },
     seoContent: {
@@ -1022,7 +1004,7 @@ export const cities: CityData[] = [
       tagline: 'Şanlıurfa\'nın Güvenilir Araç Alım Merkezi',
       title: 'Şanlıurfa Hasarlı Araç Alımı',
       subtitle: 'Eyyübiye • Haliliye • Karaköprü • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Şanlıurfa\'nın Tüm İlçelerinde Profesyonel Hizmet',
@@ -1058,7 +1040,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -1084,9 +1066,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1K+',
       responseTime: '4-5 saat',
-      satisfaction: '%96',
       experience: '5 yıl',
     },
     seoContent: {
@@ -1110,7 +1090,7 @@ export const cities: CityData[] = [
       tagline: 'Kayseri\'nin Güvenilir Araç Alım Merkezi',
       title: 'Kayseri Hasarlı Araç Alımı',
       subtitle: 'Melikgazi • Kocasinan • Talas • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Kayseri\'nin Tüm İlçelerinde Profesyonel Hizmet',
@@ -1146,7 +1126,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -1172,9 +1152,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.3K+',
       responseTime: '3-4 saat',
-      satisfaction: '%98',
       experience: '7 yıl',
     },
     seoContent: {
@@ -1198,7 +1176,7 @@ export const cities: CityData[] = [
       tagline: 'Samsun\'un Güvenilir Araç Alım Merkezi',
       title: 'Samsun Hasarlı Araç Alımı',
       subtitle: 'İlkadım • Atakum • Canik • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Samsun\'un Tüm İlçelerinde Profesyonel Hizmet',
@@ -1234,7 +1212,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -1260,9 +1238,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.1K+',
       responseTime: '3-4 saat',
-      satisfaction: '%97',
       experience: '6 yıl',
     },
     seoContent: {
@@ -1286,7 +1262,7 @@ export const cities: CityData[] = [
       tagline: 'Eskişehir\'in Güvenilir Araç Alım Merkezi',
       title: 'Eskişehir Hasarlı Araç Alımı',
       subtitle: 'Odunpazarı • Tepebaşı • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Eskişehir\'in Tüm İlçelerinde Profesyonel Hizmet',
@@ -1322,7 +1298,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -1348,9 +1324,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1K+',
       responseTime: '2-3 saat',
-      satisfaction: '%98',
       experience: '6 yıl',
     },
     seoContent: {
@@ -1374,7 +1348,7 @@ export const cities: CityData[] = [
       tagline: 'Diyarbakır\'ın Güvenilir Araç Alım Merkezi',
       title: 'Diyarbakır Hasarlı Araç Alımı',
       subtitle: 'Bağlar • Kayapınar • Yenişehir • Tüm İlçeler',
-      highlight: 'En Yüksek Fiyat Garantisi',
+      highlight: 'Ücretsiz Ekspertiz',
     },
     intro: {
       title: 'Diyarbakır\'ın Tüm İlçelerinde Profesyonel Hizmet',
@@ -1410,7 +1384,7 @@ export const cities: CityData[] = [
       {
         icon: 'fas fa-shield-alt',
         title: 'Güvenli',
-        description: 'Yasal ve güvenli işlem garantisi.',
+        description: 'Devir işlemi noter üzerinden yapılır.',
       },
     ],
     process: [
@@ -1436,9 +1410,7 @@ export const cities: CityData[] = [
       },
     ],
     stats: {
-      vehiclesBought: '1.2K+',
       responseTime: '4-5 saat',
-      satisfaction: '%96',
       experience: '7 yıl',
     },
     seoContent: {
@@ -1452,3 +1424,29 @@ export const cities: CityData[] = [
     published: true,
   },
 ];
+
+const priceClaim = /fiyat|garanti|avantaj/i;
+
+function mergeCity(base: CityData): CityData {
+  const c = cityContent[base.id];
+  if (!c) return base;
+  const baseDistrictCount = (base.districts ?? []).reduce((n, g) => n + g.areas.length, 0);
+  return {
+    ...base,
+    metaTitle: c.metaTitle,
+    metaDescription: c.metaDescription,
+    intro: {
+      ...base.intro,
+      content: c.intro,
+      highlights: base.intro.highlights.filter((h) => !priceClaim.test(h)),
+    },
+    districts: baseDistrictCount >= c.districts.length ? base.districts : [{ title: `${base.name} ilçeleri`, areas: c.districts }],
+    whyUs: base.whyUs.map((item) => priceClaim.test(`${item.title} ${item.description}`)
+      ? { ...item, title: 'Şeffaf Teklif', description: 'Teklif, aracın mevcut durumuna ve ekspertiz bulgularına dayanır.' }
+      : item),
+    seoContent: { sections: c.sections },
+    faqs: c.faqs,
+  };
+}
+
+export const cities: CityData[] = baseCities.map(mergeCity);

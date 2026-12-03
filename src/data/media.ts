@@ -16,6 +16,9 @@ export const serviceImages: Record<string, string> = {
   'hasarli-arac-alim': '/images/araban-nakit-2026/services/hasarli-arac.webp',
   'pert-arac-alim': '/images/araban-nakit-2026/services/pert-arac.webp',
   'hurda-arac-alim': '/images/araban-nakit-2026/services/hurda-arac.webp',
+  'cekme-belgeli-arac-alim': '/images/araban-nakit-2026/services/hurda-arac.webp',
+  'arizali-motor-hasarli-arac-alim': '/images/araban-nakit-2026/services/hasarli-arac.webp',
+  'yanik-sel-hasarli-arac-alim': '/images/araban-nakit-2026/services/kazali-arac.webp',
 };
 
 export const getServiceImage = (slug: string) => serviceImages[slug] || heroImage;

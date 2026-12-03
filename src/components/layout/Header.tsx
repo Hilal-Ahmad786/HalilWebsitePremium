@@ -11,6 +11,9 @@ const services = [
   ['/hizmetler/hasarli-arac-alim', 'Hasarlı Araç Alımı', 'Her tür hasar için profesyonel teklif.'],
   ['/hizmetler/pert-arac-alim', 'Pert Araç Alımı', 'Sigorta çıkışlı araçlarda güvenli süreç.'],
   ['/hizmetler/hurda-arac-alim', 'Hurda Araç Alımı', 'Resmi belgeli geri dönüşüm işlemleri.'],
+  ['/hizmetler/cekme-belgeli-arac-alim', 'Çekme Belgeli Araç Alımı', 'Kayıt durumuna uygun satış planı.'],
+  ['/hizmetler/arizali-motor-hasarli-arac-alim', 'Arızalı ve Motor Hasarlı Araç', 'Çalışmayan araçlar için değerlendirme.'],
+  ['/hizmetler/yanik-sel-hasarli-arac-alim', 'Yanık ve Sel Hasarlı Araç', 'Özel hasar türleri için ön değerlendirme.'],
 ];
 const cities = [
   ['/istanbul-hasarli-arac-alimi', 'İstanbul'], ['/ankara-hasarli-arac-alimi', 'Ankara'], ['/izmir-hasarli-arac-alimi', 'İzmir'],
